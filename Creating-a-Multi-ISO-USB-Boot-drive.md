@@ -7,9 +7,6 @@
 
 Total required space = 15G + 16G + 18G + 15G = 64G
 
-***
-
-
 ## Steps to create
 1. **Prep the USB with partition tables for each image**
 
@@ -38,8 +35,6 @@ Total required space = 15G + 16G + 18G + 15G = 64G
 6. **Eject the drive**
 
 
-***
+## And Thats It Folks
 
 Enjoy using the drive to recover devices
-
-***
