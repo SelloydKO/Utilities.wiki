@@ -7,3 +7,5 @@
 ## 2. Running script locally
 
 * Download the archive from github and run it, preety simple right
+
+* Any issues or fixes feel free to raise a bug report and ill get to fixing it
