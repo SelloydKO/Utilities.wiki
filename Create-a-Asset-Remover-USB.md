@@ -1,0 +1,31 @@
+## TL:DR
+Im using WinPE to run the live Image, and Dell Command Center along with Lenovo Asset tag utility to achieve asset tag removal.
+
+## WinPE USB prep
+
+1. Install Windows ADK and the WinPE addon.
+2. run the following command in Deployment and Imaging terminal, im using amd64 as it should be able to run on mostly any device.
+
+   `copype amd64 C:\WinPE`
+
+## Application and program loading
+
+1. Adding additional packages for scripting and such
+
+   `Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-WMI.cab"`
+
+   `Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-WMI_en-us.cab"`
+
+2. Saving changes to the boot.wim file
+
+   `Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /Commit`
+
+## Burning USB
+
+1. replace D: with what drive your USB is located on.
+
+   `MakWinPEMedia /UFD C:\WinPE D:`
+
+2. for an ISO version use this command instead
+
+   `MakeWinPEMedia /ISO C:\WinPE C:\WinPE.iso`
