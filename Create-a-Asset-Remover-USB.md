@@ -10,13 +10,17 @@ Im using WinPE to run the live Image, and Dell Command Center along with Lenovo 
 
 ## Application and program loading
 
-1. Adding additional packages for scripting and such
+1. Mounting the WinPE image
+
+   `Dism /Mount-Image /ImageFile:"C:\WinPE\media\sources\boot.wim" /Index:1 /MountDir:"C:\WinPE\mount"`
+
+2. Adding additional packages for scripting and such
 
    `Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\WinPE-WMI.cab"`
 
    `Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-WMI_en-us.cab"`
 
-2. Saving changes to the boot.wim file
+3. Saving changes to the boot.wim file
 
    `Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /Commit`
 
