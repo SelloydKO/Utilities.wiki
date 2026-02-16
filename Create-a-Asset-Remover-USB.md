@@ -20,7 +20,15 @@ Im using WinPE to run the live Image, and Dell Command Center along with Lenovo 
 
    `Dism /Add-Package /Image:"C:\WinPE\mount" /PackagePath:"C:\Program Files (x86)\Windows Kits\10\Assessment and Deployment Kit\Windows Preinstallation Environment\amd64\WinPE_OCs\en-us\WinPE-WMI_en-us.cab"`
 
-3. Saving changes to the boot.wim file
+3. Adding the asset remover scripts and dependencies to mount
+
+   Move neccessary files to "C:\WinPE\mount" folder, or at "C:\WinPE\mount\Windows\system32" depending on where you want to access the script from
+
+4. Explorer++
+
+  I like to use explorer as an additional UI to better navigate when in the PE environment
+
+5. Saving changes to the boot.wim file
 
    `Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /Commit`
 
