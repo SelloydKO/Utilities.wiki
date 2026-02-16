@@ -1,6 +1,16 @@
 ## TL:DR
 Im using WinPE to run the live Image, and Dell Command Center along with Lenovo Asset tag utility to achieve asset tag removal.
 
+## Dell and Lenovo asset remover script
+
+### Dell Asset Remover
+
+1. Download the [Dell Command Center]()
+
+### Lenovo Asset Remover
+
+1. Download the WINAIA and WINAIA64 exe packages
+
 ## Windows PE Live USB Prep
 
 1. Install [Windows ADK](https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install) and the [WinPE addon](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro?view=windows-11).
