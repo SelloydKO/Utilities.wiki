@@ -26,7 +26,7 @@ Im using WinPE to run the live Image, and Dell Command Center along with Lenovo 
 
 4. Explorer++
 
-  I like to use explorer as an additional UI to better navigate when in the PE environment
+    I like to use explorer as an additional UI to better navigate when in the PE environment
 
 5. Saving changes to the boot.wim file
 
