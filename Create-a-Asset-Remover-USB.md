@@ -3,7 +3,8 @@ Im using WinPE to run the live Image, and Dell Command Center along with Lenovo 
 
 ## Windows PE Live USB Prep
 
-1. Install Windows ADK and the WinPE addon.
+1. Install [Windows ADK](https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install) and the [WinPE addon](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/winpe-intro?view=windows-11).
+
 2. run the following command in Deployment and Imaging terminal, im using amd64 as it should be able to run on mostly any device.
 
    `copype amd64 C:\WinPE`
