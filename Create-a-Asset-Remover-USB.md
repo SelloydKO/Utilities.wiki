@@ -47,7 +47,7 @@ Im using WinPE to run the live Image, and Dell Command Center along with Lenovo 
 
 1. replace D: with what drive your USB is located on.
 
-   `MakWinPEMedia /UFD C:\WinPE D:`
+   `MakeWinPEMedia /UFD C:\WinPE D:`
 
 2. for an ISO version use this command instead
 
