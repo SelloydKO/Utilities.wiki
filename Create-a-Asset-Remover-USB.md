@@ -43,6 +43,12 @@ Im using WinPE to run the live Image, and Dell Command Center along with Lenovo 
 
    `Dism /Unmount-Image /MountDir:"C:\WinPE\mount" /Commit`
 
+## Adding Script to autorun on boot
+
+    This can be achieved by adding it to inside 
+
+    `/Windows/System32/startnet.cmd`
+
 ## Burning USB
 
 1. replace D: with what drive your USB is located on.
