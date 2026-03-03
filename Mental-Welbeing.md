@@ -1,5 +1,3 @@
-# Stay Safe Stay Healthy
+Avoid work politics, there is no need to overstretch specially if someone else steal the credits either ways
 
-# Hit the Gym
-
-# Talk to People
+No work in personal times
